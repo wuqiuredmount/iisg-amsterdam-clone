@@ -174,7 +174,7 @@
     } else {
       pageItems.forEach(function (it) { grid.appendChild(card(it)); });
     }
-    var label = filtered.length + " " + window.ARCHIVE_I18N.t("resultsLabel");
+    var label = filtered.length.toLocaleString("en-US") + " " + window.ARCHIVE_I18N.t("resultsLabel");
     if (state.q) label += " " + window.ARCHIVE_I18N.t("resultsFor") + ' "' + state.q + '"';
     if (state.series) label += " · " + state.series;
     resultCount.textContent = label;

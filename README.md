@@ -12,9 +12,9 @@ combined with a browsable edition of the **Marx–Engels Archive (ARCH00860)**.
 | Part | Contents |
 | --- | --- |
 | IISG website clone | 828 English pages (`/en`, `/news`, `/data`, `/hsn`, …) with 1,643 local assets (CSS, JS, images, fonts, PDFs) |
-| Marx–Engels Archive browser | 2,657 inventory items, 18 series, 52,649 catalogued pages, full-text title search and series filters |
+| Marx–Engels Archive browser | 2,656 inventory items, 17 series, 52,646 pages, full-text title search and series filters |
 | Web reading edition | 52,646 page images (1200 px WebP) on the `scans` branch |
-| Original scans | Per-item ZIP files with the original JPEG scans, attached to GitHub Releases (≈28.3 GB) |
+| Original scans | Per-item ZIP files with the original JPEG scans, attached to GitHub Releases (≈29.8 GB) |
 
 ## Viewing
 
@@ -33,20 +33,20 @@ The archive browser fetches JSON metadata, so opening `index.html` directly from
 ## Archive structure
 
 - `archive/` — catalogue browser and page viewer (static HTML/CSS/JS).
-- `archive/data/items.json` — all 2,657 inventory items (slug, German title, series, page counts, catalogue link).
+- `archive/data/items.json` — all 2,656 inventory items (slug, German title, series, page counts, catalogue link).
 - `archive/data/pages/<slug>.json` — page file names, page labels and pixel dimensions for each item.
 - `archive/data/thumbs/<slug>.webp` — first-page thumbnail for each item.
 - `scans` branch — the 1200 px WebP reading edition, one folder per inventory item at the branch root.
 - Releases — one ZIP per inventory item containing the original JPEG scans (`001.jpg`, `002.jpg`, …) plus a
   `metadata.json` with title, series, attribution and the catalogue link.
 
-Series: A, B, C, D, E, F, G, H, J, K, L, M, N, O, P, Q, R, S (18 series in total).
+Series: A, B, C, D, E, F, G, H, J, K, L, M, O, P, Q, R, S (17 series in total).
 
 ## Completeness and known gaps
 
-- The catalogue lists **52,649 pages**; **52,646 scans** were downloaded and are included here.
-- **N 79** (*The Labour Standard*, 1878–1881) is catalogued with 3 pages, but the source archive returns
-  HTTP 401 for them; no public images exist, so this item is shown as restricted.
+- **52,646 scans** across **2,656 inventory items** are included in full.
+- **N 79** (*The Labour Standard*, 1878–1881, 3 pages) could not be retrieved: the source archive returns HTTP 401
+  for its images, so this single item is omitted.
 - The clone covers the **English** site. Dutch (`/nl`) pages and links to external domains (e.g. `pure.knaw.nl`,
   `esshc.iisg.amsterdam`) remain online links.
 - A few very large images and documents (over the download policy limits) were left as live links to iisg.amsterdam;

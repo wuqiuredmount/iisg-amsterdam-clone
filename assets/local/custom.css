@@ -1,0 +1,109 @@
+/* Local clone additions: bilingual switcher, CJK fonts, in-page notice */
+@font-face {
+  font-family: "Roboto Slab";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/roboto-slab-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto Slab";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/roboto-slab-700.woff2") format("woff2");
+}
+
+.menu--language-switch .links {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.menu--language-switch button.language-link,
+.menu--language-switch a.language-link {
+  --size: 3.4rem;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 1.3rem;
+  padding: 0 0.4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-inline-size: var(--size);
+  min-block-size: var(--size);
+  transition: all 0.2s ease;
+  color: #fff;
+  text-decoration: none;
+  border: 0.2rem solid #fff;
+  font-weight: 700;
+}
+
+.menu--language-switch button.language-link:hover,
+.menu--language-switch button.language-link:focus-visible,
+.menu--language-switch button.language-link[aria-pressed="true"] {
+  background-color: #fff;
+  color: #4d7c98;
+}
+
+.menu--language-switch button.language-link:focus-visible {
+  outline: 0.2rem solid currentColor;
+  outline-offset: 0.2rem;
+}
+
+/* Keep the horizontal menu on ordinary laptop widths: the extra EN/中文
+   buttons and the search toggle are wider than the original single NL button. */
+@media (max-width: 1599px) {
+  .page-header__language .nl {
+    display: none;
+  }
+  html:not(.js-header-oh-active) .menu--main .menu-depth--1 > li {
+    padding-inline: 0.9rem;
+  }
+  html:not(.js-header-oh-active) .menu--main .menu-depth--1 > li > .menu__actions {
+    gap: 0.4rem;
+  }
+}
+
+@media (max-width: 1365px) {
+  html:not(.js-header-oh-active) .menu--main .menu-depth--1 > li {
+    padding-inline: 0.6rem;
+  }
+  html:not(.js-header-oh-active) .menu--main .menu-depth--1 > li > .menu__actions {
+    gap: 0.3rem;
+  }
+}
+
+html[lang="zh-CN"] body {
+  font-family: "Apercu", "Microsoft YaHei", "PingFang SC", "Noto Sans SC",
+    "Source Han Sans SC", Helvetica, Arial, sans-serif;
+}
+
+html[lang="zh-CN"] h1,
+html[lang="zh-CN"] h2,
+html[lang="zh-CN"] h3,
+html[lang="zh-CN"] .site-slogan,
+html[lang="zh-CN"] .label-heading {
+  font-family: "Roboto Slab", "Microsoft YaHei", "PingFang SC", "Noto Sans SC",
+    "Source Han Serif SC", Georgia, serif;
+}
+
+.local-search-note {
+  margin: 0.8rem 0 0;
+  font-size: 1.3rem;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+#local-zh-notice {
+  margin: 0;
+  padding: 0.8rem 2rem;
+  background: #eef3f7;
+  border-bottom: 0.1rem solid #c8d6e0;
+  color: #2f4a5c;
+  font-size: 1.3rem;
+  line-height: 1.6;
+}

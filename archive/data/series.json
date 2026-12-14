@@ -1,0 +1,110 @@
+[
+ {
+  "code": "A",
+  "label": "A. Manuskripte von Karl Marx",
+  "items": 98,
+  "pages": 7793
+ },
+ {
+  "code": "B",
+  "label": "B. Exzerpte von Karl Marx",
+  "items": 165,
+  "pages": 12796
+ },
+ {
+  "code": "C",
+  "label": "C. Briefe von Karl Marx",
+  "items": 51,
+  "pages": 781
+ },
+ {
+  "code": "D",
+  "label": "D. Briefe an Karl Marx",
+  "items": 481,
+  "pages": 6598
+ },
+ {
+  "code": "E",
+  "label": "E. Marx-Dokumente",
+  "items": 87,
+  "pages": 769
+ },
+ {
+  "code": "F",
+  "label": "F. Briefe von und an Jenny Marx",
+  "items": 40,
+  "pages": 243
+ },
+ {
+  "code": "G",
+  "label": "G. Manuskripte und Briefe von Eleanor Marx",
+  "items": 102,
+  "pages": 584
+ },
+ {
+  "code": "H",
+  "label": "H. Manuskripte von Friedrich Engels",
+  "items": 157,
+  "pages": 3434
+ },
+ {
+  "code": "J",
+  "label": "J. Exzerpte von Friedrich Engels",
+  "items": 63,
+  "pages": 1068
+ },
+ {
+  "code": "K",
+  "label": "K. Briefe von Friedrich Engels",
+  "items": 207,
+  "pages": 2132
+ },
+ {
+  "code": "L",
+  "label": "L. Briefe an Friedrich Engels",
+  "items": 854,
+  "pages": 12766
+ },
+ {
+  "code": "M",
+  "label": "M. Engels-Dokumente",
+  "items": 53,
+  "pages": 509
+ },
+ {
+  "code": "N",
+  "label": "N. Zeitungs- und Zeitschriftenartikel von Marx und Engels",
+  "items": 1,
+  "pages": 3
+ },
+ {
+  "code": "O",
+  "label": "O. Acta und Dossiers",
+  "items": 90,
+  "pages": 512
+ },
+ {
+  "code": "P",
+  "label": "P. Zeitungsausschnitte",
+  "items": 25,
+  "pages": 1442
+ },
+ {
+  "code": "Q",
+  "label": "Q. Manuskripte von Dritten",
+  "items": 39,
+  "pages": 599
+ },
+ {
+  "code": "R",
+  "label": "R. Briefe von Dritten an Dritte",
+  "items": 77,
+  "pages": 338
+ },
+ {
+  "code": "S",
+  "label": "S. Drucksachen",
+  "items": 67,
+  "pages": 282
+ }
+]

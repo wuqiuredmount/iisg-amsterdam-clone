@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Item viewer · Marx–Engels Archive</title>
+<meta name="description" content="Page-by-page viewer for an item of the Marx–Engels Archive (ARCH00860), International Institute of Social History."/>
+<link rel="icon" href="../assets/themes/iisg/favicon.ico" type="image/vnd.microsoft.icon"/>
+<link rel="stylesheet" href="assets/archive.css"/>
+</head>
+<body>
+<a class="visually-hidden" href="#main-content">Skip to main content</a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html">
+      <img src="../assets/themes/iisg/images/logo-iisg-en-white.svg" alt="International Institute of Social History"/>
+    </a>
+    <nav class="header-nav" aria-label="Archive">
+      <a href="../index.html" data-i18n="navHome">IISG Home</a>
+      <a href="index.html" data-i18n="navArchive">Marx–Engels Archive</a>
+      <button type="button" class="lang-toggle" id="lang-toggle">中文</button>
+    </nav>
+  </div>
+</header>
+
+<main class="viewer-main" id="main-content">
+  <aside class="viewer-side loading" id="side"></aside>
+  <section class="viewer-stage">
+    <div class="stage-toolbar">
+      <button type="button" id="prev" title="Previous page" aria-label="Previous page">‹</button>
+      <input class="page-input" id="page-input" type="number" min="1" value="1" title="Page number" aria-label="Page number"/>
+      <span class="label" id="page-label">1 / 1</span>
+      <button type="button" id="next" title="Next page" aria-label="Next page">›</button>
+      <span class="sep"></span>
+      <button type="button" id="zoom-out" data-i18n-title="zoomOut">−</button>
+      <button type="button" id="zoom-in" data-i18n-title="zoomIn">+</button>
+      <button type="button" id="fit" data-i18n="fit">Fit</button>
+      <button type="button" id="actual" data-i18n="actual">1:1</button>
+      <button type="button" id="fullscreen" data-i18n-title="fullscreen">⛶</button>
+    </div>
+    <div class="stage fit" id="stage">
+      <img id="page-image" alt=""/>
+    </div>
+    <div class="thumbs" id="thumbs" aria-label="Thumbnails"></div>
+  </section>
+</main>
+
+<script src="assets/config.js"></script>
+<script src="assets/common.js"></script>
+<script src="assets/viewer.js"></script>
+</body>
+</html>

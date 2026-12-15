@@ -49,8 +49,7 @@ Series: A, B, C, D, E, F, G, H, J, K, L, M, O, P, Q, R, S (17 series in total).
   for its images, so this single item is omitted.
 - The clone covers the **English** site. Dutch (`/nl`) pages and links to external domains (e.g. `pure.knaw.nl`,
   `esshc.iisg.amsterdam`) remain online links.
-- A few very large images and documents (over the download policy limits) were left as live links to iisg.amsterdam;
-  they are listed in `克隆报告.md`.
+- A few large documents (PDFs) and third-party embeds (Issuu, VPRO, Google Maps) remain links to the live sites.
 - The EN / 中文 interface switch uses machine translation for navigation and body text; German titles of archival
   items are kept unchanged.
 
@@ -68,6 +67,8 @@ Series: A, B, C, D, E, F, G, H, J, K, L, M, O, P, Q, R, S (17 series in total).
 
 - The site is a static mirror: internal links were rewritten to relative paths; the search forms in the clone
   point to the live IISG website.
+- All images referenced by the site are served from this repository; large originals that used to be linked
+  online were fetched and downscaled to a maximum of 2000 px.
 - The archive browser reads the WebP page images from the `scans` branch through
   `raw.githubusercontent.com`, and links the original ZIPs from Releases.
 - No backend is required. Page images are lazy-loaded; the viewer supports keyboard navigation

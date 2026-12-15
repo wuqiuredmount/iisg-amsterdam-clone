@@ -153,7 +153,8 @@
     var dl = rows.map(function (r) {
       return "<dt>" + esc(r[0]) + "</dt><dd>" + esc(r[1]) + "</dd>";
     }).join("");
-    var actions = '<a class="btn btn--ghost" href="' + esc(item.source) + '" target="_blank" rel="noopener">' + esc(T("viewerSource")) + "</a>";
+    var actions = '<a class="btn btn--ghost" href="' + esc(item.source) + '" target="_blank" rel="noopener">' + esc(T("viewerSource")) + "</a>" +
+      '<a class="btn btn--ghost" href="rights.html">' + esc(T("rights")) + "</a>";
     if (!item.restricted) {
       actions = '<a class="btn" id="download" href="' + esc(zipUrl()) + '" rel="noopener">' + esc(T("download")) + "</a>" + actions;
     }

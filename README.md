@@ -3,6 +3,10 @@
 A complete static clone of the English website of the **International Institute of Social History (IISG)**, Amsterdam,
 combined with a browsable edition of the **Marx–Engels Archive (ARCH00860)**.
 
+This is an **independent, non-commercial research and preservation copy**, not affiliated with or endorsed by the IISH.
+Website texts are reproduced under CC BY-NC 4.0; images and scans remain subject to third-party rights. See
+[Rights, licence and takedown](#rights-licence-and-takedown).
+
 - Live site: <https://wuqiuredmount.github.io/iisg-amsterdam-clone/>
 - Archive browser: <https://wuqiuredmount.github.io/iisg-amsterdam-clone/archive/>
 - Repository: <https://github.com/wuqiuredmount/iisg-amsterdam-clone>
@@ -53,15 +57,39 @@ Series: A, B, C, D, E, F, G, H, J, K, L, M, O, P, Q, R, S (17 series in total).
 - The EN / 中文 interface switch uses machine translation for navigation and body text; German titles of archival
   items are kept unchanged.
 
-## Source, attribution and rights
+## Rights, licence and takedown
 
-- Website content and catalogue data: **International Institute of Social History (Amsterdam)**,
-  captured from `iisg.amsterdam` and `access.iisg.amsterdam` (IIIF Presentation API) in December 2026.
-- Scans: *Collection International Institute of Social History (Amsterdam)*. Rights in the original documents
-  and in the scans remain with the IISH and the respective rights holders.
-- This repository is an independent preservation and research copy. It is not affiliated with or endorsed by the
-  IISH. Please cite the IISH when using the material. Rights holders who wish material to be corrected or removed
-  can open an issue in this repository.
+This repository is an **independent, non-commercial research and preservation copy**. It is **not affiliated with,
+approved by or endorsed by the International Institute of Social History (IISH)**. No advertising, sales or paywalls.
+See the full notice at <https://wuqiuredmount.github.io/iisg-amsterdam-clone/archive/rights.html>.
+
+**Website texts — CC BY-NC 4.0.** Texts copied from `iisg.amsterdam` remain © the IISH and are reproduced under the
+[Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/) licence, as stated on
+the [IISH License page](https://iisg.amsterdam/en/license). Attribution to the IISH is given throughout, every page keeps
+its original canonical URL and displays a source link, and the copy is non-commercial. Audiovisual material and
+scholarly publications are excluded from the IISH CC licence and remain subject to copyright law.
+
+**Metadata — CC0 1.0.** Catalogue descriptions published by the IISH are used under the
+[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) dedication.
+
+**Images and scans — no licence granted.** Photographs, posters and the digitised Marx–Engels Archive scans are
+collection materials. The IISH states in its [Use of collections](https://iisg.amsterdam/en/collections/use-collections)
+notice that it usually does **not** hold the copyright and cannot grant or refuse permission. Reproductions are made
+available for **research, teaching and private study**; publication or any other dissemination requires you to identify
+and clear rights with the copyright holders. Nothing in this repository grants a licence to these materials or claims
+ownership over them. The documents of the Marx–Engels Archive are historical papers that are generally in the public
+domain, but digitisation/reproduction rights may exist in some jurisdictions.
+
+**Required citation:** `[Name of collection], International Institute of Social History (Amsterdam)`, for example
+`Marx-Engels Archive (ARCH00860), International Institute of Social History (Amsterdam)`.
+
+**Takedown.** Rights holders, authors, the IISH or depicted persons who object to the inclusion of material can open an
+issue at <https://github.com/wuqiuredmount/iisg-amsterdam-clone/issues> or contact the repository owner via GitHub. The
+material will be removed or corrected promptly, without requiring a reason; if a whole collection is affected, the
+corresponding pages and downloads will be disabled.
+
+**Disclaimer.** The copy is provided “as is”, without warranties of accuracy, completeness or availability, and is not
+legal advice. You are responsible for clearing rights before any publication or other reuse.
 
 ## Technical notes
 

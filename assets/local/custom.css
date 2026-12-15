@@ -107,3 +107,23 @@ html[lang="zh-CN"] .label-heading {
   font-size: 1.3rem;
   line-height: 1.6;
 }
+
+/* Site-wide rights / source notice (injected on every cloned page). */
+#local-rights-notice {
+  background: #eef3f7;
+  border-top: 0.1rem solid #c8d6e0;
+  padding: 1.2rem 0;
+  color: #2f4a5c;
+  font-size: 1.2rem;
+  line-height: 1.65;
+}
+#local-rights-notice .container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 2.4rem;
+}
+#local-rights-notice a { color: #3c647b; }
+#local-rights-notice .rights-en { display: inline; }
+#local-rights-notice .rights-zh { display: none; }
+html[lang="zh-CN"] #local-rights-notice .rights-en { display: none; }
+html[lang="zh-CN"] #local-rights-notice .rights-zh { display: inline; }

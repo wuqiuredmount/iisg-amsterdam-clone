@@ -89,6 +89,7 @@
     "Submenu About IISH": "子菜单：关于 IISH",
 
     "Marx–Engels Archive": "马克思恩格斯档案",
+    "Rights & takedown": "版权与下架",
 
     "International Institute of Social History": "国际社会史研究所",
 
@@ -312,6 +313,32 @@
     actions.appendChild(link);
     li.appendChild(actions);
     menu.insertBefore(li, menu.firstChild);
+  })();
+
+  /* Add a visible rights/source notice to every cloned page. */
+  (function addRightsNotice() {
+    if (!SELF_SRC) return;
+    var root = SELF_SRC.replace(/assets\/local\/i18n\.js.*$/, "");
+    var canonical = document.querySelector('link[rel="canonical"]');
+    var source = canonical && canonical.href ? canonical.href : "https://iisg.amsterdam/";
+    var label = source.replace(/^https?:\/\//, "").replace(/\/$/, "");
+    var rightsHref = root + "archive/rights.html";
+    var div = document.createElement("div");
+    div.id = "local-rights-notice";
+    div.innerHTML =
+      '<div class="container">' +
+      '<span class="rights-en">Independent non-commercial research copy · Website texts © International Institute of Social History, ' +
+      '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a> · Source: ' +
+      '<a href="' + source + '" target="_blank" rel="noopener">' + label + "</a> · Images and scans remain subject to third-party rights · " +
+      '<a href="' + rightsHref + '">Rights &amp; takedown</a></span>' +
+      '<span class="rights-zh">独立非商业研究副本 · 网站文本版权归国际社会史研究所所有，依 ' +
+      '<a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener">CC BY-NC 4.0</a> 许可使用 · 来源：' +
+      '<a href="' + source + '" target="_blank" rel="noopener">' + label + "</a> · 图片与扫描件权利归相关权利人 · " +
+      '<a href="' + rightsHref + '">版权与下架</a></span>' +
+      "</div>";
+    var footer = document.querySelector("footer");
+    if (footer && footer.parentNode) footer.parentNode.insertBefore(div, footer);
+    else document.body.appendChild(div);
   })();
 
   var saved = null;

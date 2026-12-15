@@ -45,6 +45,19 @@ Example: `Marx-Engels Archive (ARCH00860), International Institute of Social His
 This copy is provided free of charge, without advertising, sales, paywalls or other commercial exploitation.
 Commercial use of the website texts is not permitted.
 
+## Fonts and third-party components
+
+To avoid redistributing commercially licensed font software, the **Apercu** webfonts used by the original website are
+**not included** in this public copy; the pages use a system font stack instead. Other components keep their own
+licences: Roboto Slab (Apache License 2.0), Font Awesome Free (SIL OFL 1.1 / MIT), jQuery (MIT), and the Drupal
+front-end files that form part of the mirrored website (GPLv2 or later, unmodified).
+
+## PDF documents
+
+PDF documents that form part of the mirrored website (annual reports, newsletters, brochures, etc.) are included for
+research, teaching and private study. Rights remain with the IISH, the publishers or the authors as applicable.
+The takedown procedure below applies to these documents as well.
+
 ## Takedown
 
 Rights holders, authors, the IISH, or depicted persons who object to the inclusion of material may request removal:

@@ -102,4 +102,5 @@ legal advice. You are responsible for clearing rights before any publication or 
 - No backend is required. Page images are lazy-loaded; the viewer supports keyboard navigation
   (← / →, Home / End, + / −, F for full screen).
 - The commercially licensed Apercu webfont of the original site is not redistributed; the copy uses a system font
-  stack. Roboto Slab (Apache 2.0) and Font Awesome Free (SIL OFL 1.1 / MIT) are included under their own licences.
+  stack. Roboto Slab (Apache 2.0) and Font Awesome Free (SIL OFL 1.1 / MIT) are included under their own licences;
+  see `THIRD_PARTY_LICENSES.md`.

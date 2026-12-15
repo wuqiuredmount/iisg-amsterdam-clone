@@ -49,8 +49,8 @@ Commercial use of the website texts is not permitted.
 
 To avoid redistributing commercially licensed font software, the **Apercu** webfonts used by the original website are
 **not included** in this public copy; the pages use a system font stack instead. Other components keep their own
-licences: Roboto Slab (Apache License 2.0), Font Awesome Free (SIL OFL 1.1 / MIT), jQuery (MIT), and the Drupal
-front-end files that form part of the mirrored website (GPLv2 or later, unmodified).
+licences (see `THIRD_PARTY_LICENSES.md`): Roboto Slab (Apache License 2.0), Font Awesome Free (SIL OFL 1.1 / MIT),
+jQuery (MIT), and the Drupal front-end files that form part of the mirrored website (GPLv2 or later, unmodified).
 
 ## PDF documents
 
